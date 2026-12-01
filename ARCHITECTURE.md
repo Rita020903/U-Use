@@ -1,6 +1,6 @@
 # U Use Architecture
 
-The repository contains the application in `xjtlu-market-app/`, current personal task packs in `Team_Work_Packs_20261007/`, and assessment drafts in `Final_Submission_20261006/`. `Evidence_Hub/` contains current record guidance and a labelled historical archive, not an assertion that all research or submissions are complete. Course documents, working drafts and archives are not runtime product data. Synthetic application fixtures must never be treated as real interviews or usage evidence.
+The repository contains the application in `xjtlu-market-app/`, current personal task packs in `Team_Work_Packs_20261007/`, A1 and A2 materials in `A1_Current/` and `A2_Current/`, and A3/A4 working materials in `Final_Submission_20261006/`. `Evidence_Hub/` contains current record guidance and a labelled historical archive, not an assertion that all research or submissions are complete. See the [repository guide](REPOSITORY_GUIDE.md) for coursework entry points and archive contents. The application uses its own runtime database. Synthetic application fixtures must never be treated as real interviews or usage evidence.
 
 ## Application Layers
 

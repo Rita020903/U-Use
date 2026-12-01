@@ -2,35 +2,26 @@
 
 U Use is a campus item-access application for XJTLU students across SIP and XEC (Taicang). Students can buy, borrow, rent, or permanently swap items. The application implements student-email verification, private accounts and bilateral transactions; deploying the actual database and email service remains a separate operational step.
 
-## 组员先看这里
+## 从这里进入
 
-| 要做什么 | 唯一当前入口 |
+**正在做 A2？** 打开 [A2 录制准备](A2_Current/README.md)，从制作指南、财务模型和英文脚本开始。
+
+| 要做什么 | 入口 |
 | --- | --- |
-| 找自己的分工、每周任务、模板和个人 ZIP | [七人任务包](Team_Work_Packs_20261007/README.md) |
-| 看最新版 A1 六页 PPT、PDF、测算和待补清单 | [A1 当前交付（10 月 31 日逐项核对修订）](A1_Current/README.md) |
-| 看四项正式要求、格式、评分和提交渠道 | [课程总控](Coursework_Requirements_20261020.md) |
-| 录制 A2、复核预测与资金用途 | [A2 当前准备](A2_Current/README.md) |
-| 修改 A3 草稿和 A4 支持 | [后续作业资料](Final_Submission_20261006/START_HERE.md) |
-| 看 15 份访谈的中文归纳 | [访谈润色稿](A1_Current/Research_Summaries.md) |
-| 开发产品、运行检查或看部署配置 | [产品代码](xjtlu-market-app/README.md) |
-| 看代码能否封版、实际验收范围和剩余上线条件 | [工程验收结论](xjtlu-market-app/RELEASE_ACCEPTANCE.md) |
-| 学习访谈与统计记录方法 | [AI 合成练习](Team_Examples_SYNTHETIC_20261007/README.md)，不能当真实研究 |
+| 按层级找目录、判断版本 | [仓库目录地图](REPOSITORY_GUIDE.md) |
+| 查 A1–A4 格式、评分与日期 | [课程要求汇总](Coursework_Requirements_20261020.md) |
+| 找 A1 PPT、市场测算和访谈 | [A1 仓库版与支撑材料](A1_Current/README.md) |
+| 找 A3 工作稿或 A4 写作要求 | [后续作业入口](Final_Submission_20261006/START_HERE.md) |
+| 查分工、周任务和交接 | [组员入口](00_README_先看这个.md) · [七人任务包](Team_Work_Packs_20261007/README.md) |
+| 找主张来源、周日志与团队记录 | [Evidence Hub](Evidence_Hub/README_Evidence_Hub.md) |
+| 跑产品、配置环境、查工程测试 | [产品 README](xjtlu-market-app/README.md) · [工程验收](xjtlu-market-app/RELEASE_ACCEPTANCE.md) |
+| 找历史计划和练习材料 | [历史归档](Evidence_Hub/Archive/README_Archive.md) · [合成练习](Team_Examples_SYNTHETIC_20261007/README.md) |
 
-更详细的交接说明见 [组员入口](00_README_先看这个.md)。旧分工、旧周计划和旧 PRD 已集中到 [历史归档](Evidence_Hub/Archive/README_Archive.md)，不再作为当前规范。独立分发包保留必要资料副本，不是无用途的重复文件。
-
-## Current Coursework Package
-
-[Seven individual work packs / 七人任务包](Team_Work_Packs_20261007/README.md) contains the roles confirmed on 7 October, calendar-aligned weekly task cards, independent personal folders and the assessment/submission tracker. It distinguishes plans, real evidence and synthetic training examples; none of its checklists claim that a portal submission has happened.
-
-[Current A1 / 31 October 2026](A1_Current/README.md) contains the exact six-slide deck, matching PDF, original planning model, evidence map, interview summaries and updated audit. It includes a [working record](A1_Current/A1_共享记录_工作底稿_20261031.md) with current progress, decisions, expanded seven-person responsibilities and fields for actual contributions and private access. Rita reports leading product and technical work and carrying the main workload; other members still need to confirm completed outputs. Actual research-source links, human reviews, the approved AI declaration and submission receipts remain open. The current teaching week is Week7 (26 October–1 November). This edition supersedes earlier A1 copies. Repository publication does not certify team approval or coursework submission.
-
-The initial channel is eight DTS classes, approximately430 students according to Rita. Future promotion is planned across SIP and XEC; a campus-wide launch has not been claimed. Mixed SIP/XEC interview summaries fit that intended scope and need not all be DTS. The deck no longer uses an unverified university headcount or the earlier XEC population context as its market denominator. The80 invitations and two completions over four weeks remain planning assumptions. Original workbook values are retained; its earlier430/SAM label describes the starting scope rather than the current university-wide market.
-
-[Formal coursework requirements / 20 October](Coursework_Requirements_20261020.md) reconciles all four assessments with the supplied final CW brief. [A2 preparation](A2_Current/README.md) now includes an English recording script and an editable six-month financial model. [A3/A4 preparation](Final_Submission_20261006/START_HERE.md) includes a refreshed twelve-slide working draft and independent reflection guidance. A1/A2 require the same approved file on LMO and Dream Chaser, A3 is an eight-minute pitch plus five-minute Q&A, and A4 is 1,500–2,000 words with at least three academic references in APA 7. The recorded video, authentic personal reflections, team sign-off and actual receipts remain outstanding.
-
-The project is not a generic second-hand marketplace. Its core idea is that students often need temporary access to an item without wanting to own it permanently. U Use turns that temporary use case into a structured product flow: verified identity, available time window, deposit rule, public handoff point, booking confirmation, return confirmation, and admin review.
+A1 和 A2 的仓库主目录分别是 `A1_Current/` 和 `A2_Current/`。旧作业包与个人 ZIP 保留参考副本。已提交版本以课程门户的文件和回执为准。
 
 ## Product Vision
+
+The project is not a generic second-hand marketplace. Its core idea is that students often need temporary access to an item without wanting to own it permanently. U Use turns that temporary use case into a structured product flow: verified identity, available time window, deposit rule, public handoff point, booking confirmation, return confirmation, and admin review.
 
 Our working hypothesis is that students using friends, WeChat groups or second-hand platforms may face coordination friction around dates, return responsibility and meeting places. The team has supplied fifteen interview summaries and reconfirmed their basis in team interviews. The [edited summaries](A1_Current/Research_Summaries.md) preserve conditional and negative responses. Underlying dates, consent and source records remain to be linked privately; the summaries do not establish representative demand or measured usability results.
 
@@ -82,11 +73,12 @@ Data model:
 ```text
 ENT303TC/
 ├── README.md
+├── REPOSITORY_GUIDE.md
 ├── ARCHITECTURE.md
 ├── TEAM_ROSTER_AND_DATA_POLICY.md
 ├── 00_README_先看这个.md
 ├── Coursework_Requirements_20261020.md
-├── A1_Current/                 # Latest six-slide A1 and supporting model
+├── A1_Current/                 # Repository A1 deck and source materials
 ├── A2_Current/                 # Recording script, model and production guide
 ├── Team_Work_Packs_20261007/
 ├── Final_Submission_20261006/
@@ -101,7 +93,7 @@ Important folders:
 - `xjtlu-market-app/`: the actual Next.js application; deployment details are in its README and DEPLOYMENT.md.
 - `ARCHITECTURE.md`: current application layers, ownership, storage, privacy and verification boundaries.
 - `Team_Work_Packs_20261007/`: seven personal work packs and downloadable ZIPs, weekly tasks and submission tracking.
-- `A1_Current/`: latest A1 PPT, PDF, model, interview paraphrases and progress checklist.
+- `A1_Current/`: repository A1 PPT, PDF, planning model, interview summaries and source index.
 - `A2_Current/`: canonical recording preparation and conservative financial model; no completed MP4.
 - `Final_Submission_20261006/`: refreshed A3/A4 preparation and clearly historical October 6 support; its old A1 and old market workbook are superseded.
 - `Team_Examples_SYNTHETIC_20261007/`: historical interview draft and labelled synthetic test exercises. Current interview paraphrases are separate from the 100-person fictional task data.

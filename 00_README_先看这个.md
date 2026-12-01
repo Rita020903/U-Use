@@ -1,8 +1,8 @@
 # U Use 组员入口
 
-当前版本：2026-10-20，已核对正式 CW brief。校区统一为 SIP / XEC（太仓），本周为 S1 Week 6（10 月 19 日至 25 日）。
+**开始 A2** 请打开 [A2 录制入口](A2_Current/README.md) 的英文脚本、制作指南和财务模型。[仓库目录地图](REPOSITORY_GUIDE.md) 说明各文件夹及主稿、副本和归档之间的关系。
 
-**先看 [A1 当前交付](A1_Current/README.md)**：最新版六页 PPT、PDF、测算、中文访谈归纳及整体待补清单均在这里。旧 A1 不再作为主稿；本次已重打七人个人 ZIP，含当前要求与主稿链接。
+[A1 仓库目录](A1_Current/README.md) 保留六页 PPT、PDF、测算及访谈归纳。实际提交文件及回执按课程门户记录核对。
 
 ## 先看自己的任务包
 
@@ -13,7 +13,7 @@
 | 要做什么 | 去哪里 |
 | --- | --- |
 | 看分工、本周任务、填写模板、交接与提交检查 | [七人任务包](Team_Work_Packs_20261007/README.md) |
-| 看 A1 六页成稿、PDF、测算与待补项 | [A1 当前交付](A1_Current/README.md) |
+| 查 A1 仓库版六页稿、PDF、测算与来源 | [A1 仓库版](A1_Current/README.md) |
 | 看 15 份访谈的自然语言整理 | [中文访谈归纳](A1_Current/Research_Summaries.md) |
 | 查四项格式、评分、截止和双渠道提交 | [正式要求总控](Coursework_Requirements_20261020.md) |
 | 看 A2 英文录制稿、六个月模型和分镜 | [A2 当前准备](A2_Current/README.md) |
