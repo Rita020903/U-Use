@@ -36,7 +36,7 @@ Markdown文件可以直接在GitHub上阅读。Excel请打开文件页面，使�
 | [SYNTHETIC_100_Users.csv](SYNTHETIC_100_Users.csv) | 100个虚拟画像，含校区、需要、意向和定位选择 | 需要筛选画像的组员 |
 | [SYNTHETIC_500_Task_Records.csv](SYNTHETIC_500_Task_Records.csv) | 100人各分配5项任务，共500条合成记录 | 需要练习统计或数据处理的组员 |
 
-仓库中的 [打包下载文件](../Team_Examples_SYNTHETIC_20261007.zip) 包含本目录的全部六个文件；它与在线文件保持一致，不是另一批研究数据。
+[打包下载文件](../Team_Examples_SYNTHETIC_20261007.zip) 保存这组练习材料的分发快照。材料性质、访谈版本和引用边界以在线 README 为准。
 
 ## Excel四张表怎么读
 
