@@ -1,4 +1,8 @@
-# A1 当前主稿
+# A1 仓库版与支撑材料
+
+[仓库目录地图](../REPOSITORY_GUIDE.md) · [A2 录制准备](../A2_Current/README.md)
+
+这里保留 2026 年 11 月 5 日的仓库版。后续回顾 A1 时，先与团队采用的版本核对，实际上传文件以课程门户记录为准。
 
 版本：2026-11-05。正式六页结构：Cover；Problem & Market Opportunity；Solution & Value Proposition；Technology & Innovation；Business Model；Team。主体为英文，保留全员中文姓名、原型截图、可编辑表格和图表。
 
@@ -6,7 +10,7 @@
 
 | 文件 | 用途 |
 | --- | --- |
-| [六页 PowerPoint](UUse_A1_6_Slides.pptx) | A1正式格式主稿 |
+| [六页 PowerPoint](UUse_A1_6_Slides.pptx) | 仓库版 A1 PPT |
 | [六页 PDF](UUse_A1_6_Slides.pdf) | 同版预览；不替代要求的PowerPoint |
 | [六页概览](A1_Slide_Overview.webp) | 快速查看版式 |
 | [市场边界和公式](Market_Sizing_20261105.md) | 官网人口、服务边界、情景输入和复算方法 |
