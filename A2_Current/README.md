@@ -1,6 +1,6 @@
 # A2 当前录制准备
 
-[仓库目录地图](../REPOSITORY_GUIDE.md) · [课程要求汇总](../Coursework_Requirements_20261020.md)
+[仓库目录地图](../docs/repository-guide.md) · [课程要求汇总](../coursework/requirements.md)
 
 本目录是 A2 的编辑入口。现有脚本、制作指南和模型为 2026 年 10 月 20 日草稿，依据正式 CW brief 第 13–17 页。最终提交文件是英文 MP4。
 
@@ -19,4 +19,4 @@
 
 建议资金请求为 CNY900 的非稀释性验证经费，先 CNY200，第二阶段 CNY700 需真实试点复核与批准。团队未批准、未联系或未获得任何资金；录制前必须核实请求金额和用途。当前模型的 5% 后期费率、付费意愿及成本也未验证。
 
-A1 支撑材料见 [仓库版 A1](../A1_Current/README.md)。旧 26,000 人、120 次邀请、7 次交易、CNY216 GMV 等口径不再用于当前脚本。正式要求和仍需提供的材料见 [课程总控](../Coursework_Requirements_20261020.md)。
+A1 支撑材料见 [仓库版 A1](../A1_Current/README.md)。旧 26,000 人、120 次邀请、7 次交易、CNY216 GMV 等口径不再用于当前脚本。正式要求和仍需提供的材料见 [课程总控](../coursework/requirements.md)。

@@ -1,6 +1,6 @@
 # U Use 七人分工与每周工作包
 
-[仓库目录地图](../REPOSITORY_GUIDE.md) · [A2 录制准备](../A2_Current/README.md) · [团队分工与贡献记录](../Evidence_Hub/00_Team_Admin/03_分工表.md)
+[仓库目录地图](../docs/repository-guide.md) · [A2 录制准备](../A2_Current/README.md) · [团队分工与贡献记录](../Evidence_Hub/00_Team_Admin/03_分工表.md)
 
 按Rita在2026-10-07确认的分工建立七个可单独发送的文件夹，覆盖当前S1 Week 4至A4截止。每人有21张阶段任务卡、独立资料副本、空白记录模板、A4支持和提交检查。更新2026-10-20。职责来自Rita确认，课程要求已核对正式CW brief，日期来自所附校历。任务卡上的周次对应建包时的校历。先看个人 README 和最新交接说明，再按实际周次找任务卡。任务卡是计划，不是已完成证据；任何勾选需有实际记录。内部数量/彩排/提前上传目标不是官方评分配额。
 
@@ -38,4 +38,4 @@
 
 当前15份访谈摘要经团队确认源自访谈，整理稿在A1_Current，日期、同意和私有原记录仍需关联。目录中早期“AI合成例子”的100人/500任务表仍是练习，不能因摘要已确认便把这些表也算作真实测试，亦不自动满足W5/W9。所有敏感原始材料、A4正文、成绩及回执放私有Evidence Hub，公开GitHub只保留安全材料和状态。
 
-旧Week 3分工、旧日历和旧计划已集中移入Evidence_Hub/Archive，仅供历史参考；本包当前角色与校历优先。当前主稿：[A1](../A1_Current/README.md)、[A2](../A2_Current/README.md)、[四项总控](../Coursework_Requirements_20261020.md)。Final_Submission的A3已刷新为10月20日阶段草稿，2027提交前仍须更新；A2没有最终MP4。资料与产品代码的上传状态以GitHub main分支和提交记录为准；GitHub上传不等于课程门户提交。
+旧Week 3分工、旧日历和旧计划已集中移入Evidence_Hub/Archive，仅供历史参考；本包当前角色与校历优先。当前主稿：[A1](../A1_Current/README.md)、[A2](../A2_Current/README.md)、[四项总控](../coursework/requirements.md)。Final_Submission的A3已刷新为10月20日阶段草稿，2027提交前仍须更新；A2没有最终MP4。资料与产品代码的上传状态以GitHub main分支和提交记录为准；GitHub上传不等于课程门户提交。

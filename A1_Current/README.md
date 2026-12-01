@@ -1,6 +1,6 @@
 # A1 仓库版与支撑材料
 
-[仓库目录地图](../REPOSITORY_GUIDE.md) · [A2 录制准备](../A2_Current/README.md)
+[仓库目录地图](../docs/repository-guide.md) · [A2 录制准备](../A2_Current/README.md)
 
 这里保留 2026 年 11 月 5 日的仓库版。后续回顾 A1 时，先与团队采用的版本核对，实际上传文件以课程门户记录为准。
 

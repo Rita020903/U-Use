@@ -1,17 +1,17 @@
-# A4 Writing Support | 李元龙
+# A4 Writing Support | 汪睿
 
-> 2026-10-07角色更新：本文旧角色/例子仅作历史写作原料；以 [本人新版职责与A4支持](../../Team_Work_Packs_20261007/05_李元龙/A4个人写作支持.md) 为准。分工不证明贡献已完成；A4必须本人独立写作并提交。
+> 2026-10-07角色更新：本文旧角色/例子仅作历史写作原料；以 [本人新版职责与A4支持](../../../Team_Work_Packs_20261007/02_%E6%B1%AA%E7%9D%BF/A4%E4%B8%AA%E4%BA%BA%E5%86%99%E4%BD%9C%E6%94%AF%E6%8C%81.md) 为准。分工不证明贡献已完成；A4必须本人独立写作并提交。
 
-Proposed role: Competitor and substitute analysis. The team must confirm this allocation against actual work.
+Proposed role: Presentation and demonstration. The team must confirm this allocation against actual work.
 Deadline: 16 April 2027. Weight: 30%. The final CW brief requires 1,500–2,000 words, individual .docx via LMO, four labelled themes, at least three academic references in APA7 and at least three actionable commitments. See README_20261020.md. This file is tailored writing support, not a completed first-person report.
 
-## Reflection Focus: Fair comparison and strategic trade-offs
+## Reflection Focus: Persuasive communication with uncertainty
 
-Existing second-hand and rental services already solve parts of the problem. A fair comparison examines the same task and criteria across alternatives. Missing homepage information does not prove that a competitor lacks a feature.
+A credible demonstration distinguishes a working workflow from a tested business hypothesis. Demonstrating local SMTP, manual timetable correction and off-platform payment honestly can be more persuasive than claiming unsupported maturity.
 
 ## Evidence You Must Identify
 
-Identify a comparison you actually performed, with dated screenshots or source links. Explain how it changed a product choice and which uncertainty remains.
+Describe one rehearsal or presentation you actually led. Attach the version or feedback. Explain what changed and why rather than asserting that the audience liked it.
 
 For every contribution claim, record date, exact task, personal action, evidence path, outcome and limitation. Do not claim teammates' or AI-generated work as your own. Proposed roles, synthetic fixtures and planned research do not prove completed work.
 
@@ -36,7 +36,7 @@ Use the four official themes: learning/skills; team dynamics including a tension
 
 ## Analytical Paragraph You Can Build On
 
-Existing second-hand and rental services already solve parts of the problem. A fair comparison examines the same task and criteria across alternatives. Missing homepage information does not prove that a competitor lacks a feature. A useful reflection therefore connects a specific personal action to a recorded result and critically examines another plausible explanation. For example, a clearer demo may improve communication without changing demand, and a passing test may establish a technical condition without establishing a viable business. The individual's reflection should explain that distinction through their own authentic experience.
+A credible demonstration distinguishes a working workflow from a tested business hypothesis. Demonstrating local SMTP, manual timetable correction and off-platform payment honestly can be more persuasive than claiming unsupported maturity. A useful reflection therefore connects a specific personal action to a recorded result and critically examines another plausible explanation. For example, a clearer demo may improve communication without changing demand, and a passing test may establish a technical condition without establishing a viable business. The individual's reflection should explain that distinction through their own authentic experience.
 
 ## Before Submission
 

@@ -4,6 +4,6 @@
 
 使用 [黄禹轩的 Weekly Log 模板](../../Team_Work_Packs_20261007/06_黄禹轩/模板/Weekly_Log模板.md)，当前逐周任务见其个人任务包。日志中的全组审阅、伦理与 AI 核查声明只能在实际核验后确认。
 
-[2026-10-06 工程更新记录](../../Final_Submission_20261006/02_Support/Weekly_Log_20261006.md) 是一次实际工程工作的草稿记录，不是全组所有周次的提交证明。后续实际进展应继续补入共享文档。
+[2026-10-06 工程更新记录](../../coursework/portfolio/02_Support/Weekly_Log_20261006.md) 是一次实际工程工作的草稿记录，不是全组所有周次的提交证明。后续实际进展应继续补入共享文档。
 
 旧 Week 1–3 的预填正文和 Week 4–14 骨架已移入 Archive/Historical_Evidence_Plans/01_Weekly_Log，不能原样当成真实团队日志提交。此仓库不包含已核验的课程门户回执。

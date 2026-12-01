@@ -80,4 +80,4 @@ XEC，二年级，借用者，需求每学期不超过一次。低频使用、�
 
 ## 来源登记
 
-旧稿保留在 [GitHub 原始版本位置](https://github.com/Rita020903/U-Use/blob/main/Team_Examples_SYNTHETIC_20261007/SYNTHETIC_15_Interviews.md)，便于核对表达和版本。毛相宜需私有登记 V001–V015 对应的实际日期、原始记录位置及同意状态，不把个人身份和录音公开。原目录中的 100 人合成测试表是另一份练习材料，不能与这 15 份摘要合并计算真实研究人数。
+旧稿保留在 [GitHub 原始版本位置](https://github.com/Rita020903/U-Use/blob/main/coursework/examples/SYNTHETIC_15_Interviews.md)，便于核对表达和版本。毛相宜需私有登记 V001–V015 对应的实际日期、原始记录位置及同意状态，不把个人身份和录音公开。原目录中的 100 人合成测试表是另一份练习材料，不能与这 15 份摘要合并计算真实研究人数。

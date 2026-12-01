@@ -4,7 +4,7 @@
 
 当前S1 Week 7（10-26至11-01）。本轮新分配：复核已有15份访谈归纳，整理三项需求、反例、摘要ID和产品取舍；原件索引与两校区记录人核对。具体访谈日期未知时继续标未知，不重新编排访谈。任务尚未预记为完成。
 
-[A1当前主稿](https://github.com/Rita020903/U-Use/blob/main/A1_Current/README.md)、[A2录制与模型](https://github.com/Rita020903/U-Use/blob/main/A2_Current/README.md)、[正式要求总控](https://github.com/Rita020903/U-Use/blob/main/Coursework_Requirements_20261020.md)。本地正式规则在“共同规则”；本次ZIP已重打，旧“现有草稿”和源码快照只供追溯。技能暂按分配工作方向描述，须本人确认，不编造履历。
+[A1当前主稿](https://github.com/Rita020903/U-Use/blob/main/A1_Current/README.md)、[A2录制与模型](https://github.com/Rita020903/U-Use/blob/main/A2_Current/README.md)、[正式要求总控](https://github.com/Rita020903/U-Use/blob/main/coursework/requirements.md)。本地正式规则在“共同规则”；本次ZIP已重打，旧“现有草稿”和源码快照只供追溯。技能暂按分配工作方向描述，须本人确认，不编造履历。
 
 你的当前主责是需求归纳与证据索引复核。实际记录人由Rita确认：SIP李元龙、XEC黄俊杰。旧任务卡作为原计划参考；你完成核对后登记实际版本和修改意见，不把AI辅助草稿当作本人已完成工作。
 

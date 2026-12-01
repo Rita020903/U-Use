@@ -1,17 +1,17 @@
-# A4 Writing Support | 毛相宜
+# A4 Writing Support | 李元龙
 
-> 2026-10-07角色更新：本文旧角色/例子仅作历史写作原料；以 [本人新版职责与A4支持](../../Team_Work_Packs_20261007/03_毛相宜/A4个人写作支持.md) 为准。分工不证明贡献已完成；A4必须本人独立写作并提交。
+> 2026-10-07角色更新：本文旧角色/例子仅作历史写作原料；以 [本人新版职责与A4支持](../../../Team_Work_Packs_20261007/05_%E6%9D%8E%E5%85%83%E9%BE%99/A4%E4%B8%AA%E4%BA%BA%E5%86%99%E4%BD%9C%E6%94%AF%E6%8C%81.md) 为准。分工不证明贡献已完成；A4必须本人独立写作并提交。
 
-Proposed role: USP, story and brand. The team must confirm this allocation against actual work.
+Proposed role: Competitor and substitute analysis. The team must confirm this allocation against actual work.
 Deadline: 16 April 2027. Weight: 30%. The final CW brief requires 1,500–2,000 words, individual .docx via LMO, four labelled themes, at least three academic references in APA7 and at least three actionable commitments. See README_20261020.md. This file is tailored writing support, not a completed first-person report.
 
-## Reflection Focus: Differentiation and user priorities
+## Reflection Focus: Fair comparison and strategic trade-offs
 
-The proposed differentiation combines date-aware availability with a request-first board. Its appeal remains a hypothesis until comparative tests show whether users complete a useful task more easily than with existing alternatives.
+Existing second-hand and rental services already solve parts of the problem. A fair comparison examines the same task and criteria across alternatives. Missing homepage information does not prove that a competitor lacks a feature.
 
 ## Evidence You Must Identify
 
-Describe a brand or positioning decision you actually contributed to. Include an earlier version and feedback. Explain which user segment you chose and which you deliberately excluded.
+Identify a comparison you actually performed, with dated screenshots or source links. Explain how it changed a product choice and which uncertainty remains.
 
 For every contribution claim, record date, exact task, personal action, evidence path, outcome and limitation. Do not claim teammates' or AI-generated work as your own. Proposed roles, synthetic fixtures and planned research do not prove completed work.
 
@@ -36,7 +36,7 @@ Use the four official themes: learning/skills; team dynamics including a tension
 
 ## Analytical Paragraph You Can Build On
 
-The proposed differentiation combines date-aware availability with a request-first board. Its appeal remains a hypothesis until comparative tests show whether users complete a useful task more easily than with existing alternatives. A useful reflection therefore connects a specific personal action to a recorded result and critically examines another plausible explanation. For example, a clearer demo may improve communication without changing demand, and a passing test may establish a technical condition without establishing a viable business. The individual's reflection should explain that distinction through their own authentic experience.
+Existing second-hand and rental services already solve parts of the problem. A fair comparison examines the same task and criteria across alternatives. Missing homepage information does not prove that a competitor lacks a feature. A useful reflection therefore connects a specific personal action to a recorded result and critically examines another plausible explanation. For example, a clearer demo may improve communication without changing demand, and a passing test may establish a technical condition without establishing a viable business. The individual's reflection should explain that distinction through their own authentic experience.
 
 ## Before Submission
 

@@ -4,7 +4,7 @@
 
 当前S1 Week 6（10-19至10-25）。本周：复算80×10%×25%=2、供给上限8、现金-180；准备W9至少三名真实用户观察，区分研究与QA。
 
-[A1当前主稿](https://github.com/Rita020903/U-Use/blob/main/A1_Current/README.md)、[A2录制与模型](https://github.com/Rita020903/U-Use/blob/main/A2_Current/README.md)、[正式要求总控](https://github.com/Rita020903/U-Use/blob/main/Coursework_Requirements_20261020.md)。本地正式规则在“共同规则”；本次ZIP已重打，旧“现有草稿”和源码快照只供追溯。技能暂按分配工作方向描述，须本人确认，不编造履历。
+[A1当前主稿](https://github.com/Rita020903/U-Use/blob/main/A1_Current/README.md)、[A2录制与模型](https://github.com/Rita020903/U-Use/blob/main/A2_Current/README.md)、[正式要求总控](https://github.com/Rita020903/U-Use/blob/main/coursework/requirements.md)。本地正式规则在“共同规则”；本次ZIP已重打，旧“现有草稿”和源码快照只供追溯。技能暂按分配工作方向描述，须本人确认，不编造履历。
 
 你的主责是用户测试与统计。更新2026-10-20。职责来自Rita确认，课程要求已核对正式CW brief，日期来自所附校历。任务卡是计划，不是已完成证据；任何勾选需有实际记录。内部数量/彩排/提前上传目标不是官方评分配额。
 

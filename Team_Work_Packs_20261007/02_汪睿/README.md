@@ -4,7 +4,7 @@
 
 当前S1 Week 7（10-26至11-01）。Rita确认你任副组长，当前主要负责成员之间的协调、交接和进度沟通；主要pre任务放在第二学期A3，届时统筹讲述分工、彩排与答疑。下方旧任务卡是原计划参考，冲突时按本次分工执行，不把未来展示写成已完成。
 
-[A1当前主稿](https://github.com/Rita020903/U-Use/blob/main/A1_Current/README.md)、[A2录制与模型](https://github.com/Rita020903/U-Use/blob/main/A2_Current/README.md)、[正式要求总控](https://github.com/Rita020903/U-Use/blob/main/Coursework_Requirements_20261020.md)。本地正式规则在“共同规则”；本次ZIP已重打，旧“现有草稿”和源码快照只供追溯。技能暂按分配工作方向描述，须本人确认，不编造履历。
+[A1当前主稿](https://github.com/Rita020903/U-Use/blob/main/A1_Current/README.md)、[A2录制与模型](https://github.com/Rita020903/U-Use/blob/main/A2_Current/README.md)、[正式要求总控](https://github.com/Rita020903/U-Use/blob/main/coursework/requirements.md)。本地正式规则在“共同规则”；本次ZIP已重打，旧“现有草稿”和源码快照只供追溯。技能暂按分配工作方向描述，须本人确认，不编造履历。
 
 你的主责是副组长协调和第二学期展示筹备。当前A1由Rita主导整合，不自动把已有分析归为你本人完成。具体行动、交接和后续展示按实际记录。
 

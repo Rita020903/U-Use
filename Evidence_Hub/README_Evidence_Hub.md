@@ -1,6 +1,6 @@
 # Evidence Hub
 
-[仓库目录地图](../REPOSITORY_GUIDE.md) · [A2 制作与证据指南](../A2_Current/Production_and_Evidence.md)
+[仓库目录地图](../docs/repository-guide.md) · [A2 制作与证据指南](../A2_Current/Production_and_Evidence.md)
 
 这是团队记录和资料留存区，不是新的任务清单。当前分工、准确校历和每周执行要求统一查看 [七人任务包](../Team_Work_Packs_20261007/README.md)。
 
@@ -13,7 +13,7 @@
 | 章程、基线、会议、真实贡献及 AI 使用记录 | [团队记录](00_Team_Admin/03_分工表.md)；同目录保留空白章程、基线和会议模板 |
 | Weekly Log | [日志说明](01_Weekly_Log/README.md)，由黄禹轩汇总到同一个可共享的在线文档 |
 | 当前A1与实际工程更新记录 | [A1 仓库版与来源](../A1_Current/README.md)；[工程验收](../xjtlu-market-app/RELEASE_ACCEPTANCE.md) |
-| 当前研究记录表 | [真实研究空白表](../Final_Submission_20261006/02_Support/Research_Record_Form.md) |
+| 当前研究记录表 | [真实研究空白表](../coursework/portfolio/02_Support/Research_Record_Form.md) |
 | 旧模型、旧周计划、旧日志草稿和 PRD | [历史归档](Archive/README_Archive.md)，不是当前任务或真实完成证明 |
 
 过去按 Week 1–14 编写的“照做”计划包含旧负责人、错误周次及未核实假设，已移入 Archive。不要据其填写当前贡献、人数或提交状态；历史文件存在不代表当时任务已完成。

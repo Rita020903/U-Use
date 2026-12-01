@@ -8,4 +8,4 @@
 | 旧周计划、旧 PRD 和早期工作稿 | [历史归档说明](Archive/README_Archive.md) |
 | A2 当前制作与证据要求 | [A2 制作与证据指南](../A2_Current/Production_and_Evidence.md) |
 
-目录用途和私有资料存放规则见 [Evidence Hub 说明](README_Evidence_Hub.md)。全仓库导航见 [目录地图](../REPOSITORY_GUIDE.md)。
+目录用途和私有资料存放规则见 [Evidence Hub 说明](README_Evidence_Hub.md)。全仓库导航见 [目录地图](../docs/repository-guide.md)。

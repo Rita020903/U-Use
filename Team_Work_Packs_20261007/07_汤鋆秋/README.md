@@ -4,7 +4,7 @@
 
 当前S1 Week 7（10-26至11-01）。Rita确认你负责细节校对与版本拉齐：核对姓名/校区/数字/单位/来源，检查PPT、PDF及支撑文件的一致性，维护当前版本清单。旧卡片中的迭代任务以本次职责澄清为准。
 
-[A1当前主稿](https://github.com/Rita020903/U-Use/blob/main/A1_Current/README.md)、[A2录制与模型](https://github.com/Rita020903/U-Use/blob/main/A2_Current/README.md)、[正式要求总控](https://github.com/Rita020903/U-Use/blob/main/Coursework_Requirements_20261020.md)。本地正式规则在“共同规则”；本次ZIP已重打，旧“现有草稿”和源码快照只供追溯。技能暂按分配工作方向描述，须本人确认，不编造履历。
+[A1当前主稿](https://github.com/Rita020903/U-Use/blob/main/A1_Current/README.md)、[A2录制与模型](https://github.com/Rita020903/U-Use/blob/main/A2_Current/README.md)、[正式要求总控](https://github.com/Rita020903/U-Use/blob/main/coursework/requirements.md)。本地正式规则在“共同规则”；本次ZIP已重打，旧“现有草稿”和源码快照只供追溯。技能暂按分配工作方向描述，须本人确认，不编造履历。
 
 你的主责是细节校对和版本统一；不默认负责编程或全部工程验收。实际校对过哪些文件、发现什么、对应哪版修改，完成后留记录。
 

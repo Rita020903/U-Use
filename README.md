@@ -10,7 +10,7 @@
 <p align="center">
   <a href="#the-product">Product</a> ·
   <a href="#run-locally">Run locally</a> ·
-  <a href="ARCHITECTURE.md">Architecture</a> ·
+  <a href="docs/architecture.md">Architecture</a> ·
   <a href="A2_Current/README.md">A2 pitch</a>
 </p>
 
@@ -33,7 +33,7 @@ Student email verification ties activity to individual accounts. The prototype k
 <details>
 <summary>View the prototype interface</summary>
 
-![U Use prototype with campus, date and category filters](Final_Submission_20261006/02_Support/Product_Preview.png)
+![U Use prototype with campus, date and category filters](coursework/portfolio/02_Support/Product_Preview.png)
 
 *Prototype preview with demonstration listings.*
 
@@ -58,8 +58,8 @@ See the [local configuration](xjtlu-market-app/README.md#本地运行) for authe
 | --- | --- |
 | [A2 pitch](A2_Current/README.md) | Script, production guidance and financial model |
 | [A1 venture deck](A1_Current/README.md) | Repository copy of the pitch deck, source material and market model |
-| [A3 and A4 portfolio](Final_Submission_20261006/README.md) | Presentation working draft, individual reflection guidance and earlier supporting files |
+| [A3 and A4 portfolio](coursework/portfolio/README.md) | Presentation working draft, individual reflection guidance and earlier supporting files |
 | [Evidence Hub](Evidence_Hub/README.md) | Claim sources, team records, weekly log entry and historical drafts |
-| [Team workspace](00_README_%E5%85%88%E7%9C%8B%E8%BF%99%E4%B8%AA.md) | Roles, submission requirements and individual task packs |
+| [Team workspace](docs/team-start.md) | Roles, submission requirements and individual task packs |
 
-[Repository guide](REPOSITORY_GUIDE.md) · [Coursework requirements](Coursework_Requirements_20261020.md) · [Deployment](xjtlu-market-app/DEPLOYMENT.md)
+[Repository guide](docs/repository-guide.md) · [Coursework requirements](coursework/requirements.md) · [Deployment](xjtlu-market-app/DEPLOYMENT.md)

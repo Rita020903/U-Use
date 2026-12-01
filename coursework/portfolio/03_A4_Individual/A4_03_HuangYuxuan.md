@@ -1,17 +1,17 @@
-# A4 Writing Support | 黄俊杰
+# A4 Writing Support | 黄禹轩
 
-> 2026-10-07角色更新：本文旧角色/例子仅作历史写作原料；以 [本人新版职责与A4支持](../../Team_Work_Packs_20261007/04_黄俊杰/A4个人写作支持.md) 为准。分工不证明贡献已完成；A4必须本人独立写作并提交。
+> 2026-10-07角色更新：本文旧角色/例子仅作历史写作原料；以 [本人新版职责与A4支持](../../../Team_Work_Packs_20261007/06_%E9%BB%84%E7%A6%B9%E8%BD%A9/A4%E4%B8%AA%E4%BA%BA%E5%86%99%E4%BD%9C%E6%94%AF%E6%8C%81.md) 为准。分工不证明贡献已完成；A4必须本人独立写作并提交。
 
-Proposed role: User research coordination. The team must confirm this allocation against actual work.
+Proposed role: Weekly log and evidence coordination. The team must confirm this allocation against actual work.
 Deadline: 16 April 2027. Weight: 30%. The final CW brief requires 1,500–2,000 words, individual .docx via LMO, four labelled themes, at least three academic references in APA7 and at least three actionable commitments. See README_20261020.md. This file is tailored writing support, not a completed first-person report.
 
-## Reflection Focus: Research ethics and falsifiable learning
+## Reflection Focus: Traceability and team organisation
 
-A small convenience sample can reveal usability failures but cannot establish campus-wide demand. Neutral questions, participant consent and raw anonymised notes help the team avoid turning preferences into imaginary evidence.
+An evidence register allows the team to connect a claim to a source, an assumption or an executed test. Technical test results cannot replace participant evidence. Version histories need an identifiable owner and date.
 
 ## Evidence You Must Identify
 
-Use only sessions you actually conducted or observed. Explain recruitment bias, a surprising observation and its impact. If research is incomplete, reflect on the limitation without inventing participants.
+Identify a record you actually maintained and a coordination problem you resolved. Explain how your system changed a team decision, with the underlying file or meeting record.
 
 For every contribution claim, record date, exact task, personal action, evidence path, outcome and limitation. Do not claim teammates' or AI-generated work as your own. Proposed roles, synthetic fixtures and planned research do not prove completed work.
 
@@ -36,7 +36,7 @@ Use the four official themes: learning/skills; team dynamics including a tension
 
 ## Analytical Paragraph You Can Build On
 
-A small convenience sample can reveal usability failures but cannot establish campus-wide demand. Neutral questions, participant consent and raw anonymised notes help the team avoid turning preferences into imaginary evidence. A useful reflection therefore connects a specific personal action to a recorded result and critically examines another plausible explanation. For example, a clearer demo may improve communication without changing demand, and a passing test may establish a technical condition without establishing a viable business. The individual's reflection should explain that distinction through their own authentic experience.
+An evidence register allows the team to connect a claim to a source, an assumption or an executed test. Technical test results cannot replace participant evidence. Version histories need an identifiable owner and date. A useful reflection therefore connects a specific personal action to a recorded result and critically examines another plausible explanation. For example, a clearer demo may improve communication without changing demand, and a passing test may establish a technical condition without establishing a viable business. The individual's reflection should explain that distinction through their own authentic experience.
 
 ## Before Submission
 
