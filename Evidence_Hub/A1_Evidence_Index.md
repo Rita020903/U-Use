@@ -1,10 +1,10 @@
 # A1 Evidence Hub index
 
-Current index: 5 November 2026. This repository already contains the public Evidence Hub and linked A1 supporting materials. The team's OneDrive folder is a separate restricted store; its contents and sharing permissions have not been inspected through the repository.
+Evidence snapshot: 5 November 2026. This repository already contains the public Evidence Hub and linked A1 supporting materials. The team's OneDrive folder is a separate restricted store; its contents and sharing permissions have not been inspected through the repository.
 
 | Evidence category | Existing record | What it supports |
 | --- | --- | --- |
-| Current submission deck and preview | [A1 Current](../A1_Current/README.md) | Six-slide problem, market, solution, technology, business model and team case |
+| Repository deck and preview | [A1 repository archive](../A1_Current/README.md) | Six-slide problem, market, solution, technology, business model and team case |
 | Claim-evidence map | [Claims and Evidence](../A1_Current/Claims_and_Evidence.csv) | Claim IDs, sources, type of support and limitations |
 | Market population and formula | [Market boundary and calculations](../A1_Current/Market_Sizing_20261105.md) | Official 26,000+ population source, explicit four-week scenario and distinct pilot-activity units |
 | Research/testing participation | [Retrospective participation account](../A1_Current/Research_Participation_20261105.md) | Approximate78-person team estimate across questionnaire, iterative experience and feedback; not78 completed tasks or transactions |
